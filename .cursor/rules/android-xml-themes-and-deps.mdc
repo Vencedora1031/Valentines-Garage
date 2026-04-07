@@ -1,0 +1,18 @@
+---
+description: Keep res/values themes aligned with Gradle deps (avoid AAPT parent not found)
+alwaysApply: true
+---
+
+# Android XML themes vs dependencies
+
+Styles in `res/values/themes.xml` (and `styles.xml`) use `parent="..."` that must exist in **merged resources**. Those parents come from **AAR libraries**, not from Compose-only artifacts.
+
+| If `parent` is like… | Add dependency |
+|----------------------|----------------|
+| `Theme.Material3.*` | `com.google.android.material:material` |
+| `Theme.AppCompat.*` | `androidx.appcompat:appcompat` |
+| `Theme.MaterialComponents.*` | `com.google.android.material:material` |
+
+`androidx.compose.material3` **does not** define XML `Theme.Material3.*` for the manifest/Activity; it is Compose UI only. If you change a theme `parent`, update `app/build.gradle.kts` in the same change.
+
+After editing themes, run `assembleDebug` (or Sync) so AAPT fails early if a parent is missing.

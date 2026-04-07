@@ -1,0 +1,68 @@
+com.valentinesgarage.app-resValues-0 C:\Android projects\MAP app\app\build\generated\res\resValues\debug
+com.valentinesgarage.app-updated_navigation_xml-1 C:\Android projects\MAP app\app\build\generated\updated_navigation_xml\debug
+com.valentinesgarage.app-packageDebugResources-2 C:\Android projects\MAP app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.valentinesgarage.app-packageDebugResources-3 C:\Android projects\MAP app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.valentinesgarage.app-debug-4 C:\Android projects\MAP app\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.valentinesgarage.app-debug-5 C:\Android projects\MAP app\app\src\debug\res
+com.valentinesgarage.app-main-6 C:\Android projects\MAP app\app\src\main\res
+com.valentinesgarage.app-ui-geometry-release-7 C:\Users\utaar\.gradle\caches\9.0.0\transforms\03a7f711dc8f7e62c0900c70620015b0\transformed\ui-geometry-release\res
+com.valentinesgarage.app-drawerlayout-1.1.1-8 C:\Users\utaar\.gradle\caches\9.0.0\transforms\068a63300b55107a3e99fe6bc7658130\transformed\drawerlayout-1.1.1\res
+com.valentinesgarage.app-navigation-runtime-ktx-2.7.7-9 C:\Users\utaar\.gradle\caches\9.0.0\transforms\0844316458ef06a6fdfea3f2461c8855\transformed\navigation-runtime-ktx-2.7.7\res
+com.valentinesgarage.app-coordinatorlayout-1.1.0-10 C:\Users\utaar\.gradle\caches\9.0.0\transforms\1260650810a6c422ca58dd9958c58f6e\transformed\coordinatorlayout-1.1.0\res
+com.valentinesgarage.app-transition-1.5.0-11 C:\Users\utaar\.gradle\caches\9.0.0\transforms\1cd155e15a333bb09c45b1b3261b65db\transformed\transition-1.5.0\res
+com.valentinesgarage.app-recyclerview-1.1.0-12 C:\Users\utaar\.gradle\caches\9.0.0\transforms\2120aef120287003f23e489e1b7b0ac0\transformed\recyclerview-1.1.0\res
+com.valentinesgarage.app-profileinstaller-1.3.1-13 C:\Users\utaar\.gradle\caches\9.0.0\transforms\214833e4dcabdfcedcd00224d0f4802c\transformed\profileinstaller-1.3.1\res
+com.valentinesgarage.app-core-1.13.1-14 C:\Users\utaar\.gradle\caches\9.0.0\transforms\229b7d522d520e87a7521fda7fbb9e52\transformed\core-1.13.1\res
+com.valentinesgarage.app-activity-ktx-1.9.0-15 C:\Users\utaar\.gradle\caches\9.0.0\transforms\25207c7d154c9fd70c1a04fbda509736\transformed\activity-ktx-1.9.0\res
+com.valentinesgarage.app-appcompat-resources-1.6.1-16 C:\Users\utaar\.gradle\caches\9.0.0\transforms\25549d0e2d6168d71daa186fd5f89b9e\transformed\appcompat-resources-1.6.1\res
+com.valentinesgarage.app-emoji2-1.3.0-17 C:\Users\utaar\.gradle\caches\9.0.0\transforms\27fbe33a7d08b1e41ce9fbe6b13dc1e0\transformed\emoji2-1.3.0\res
+com.valentinesgarage.app-foundation-layout-release-18 C:\Users\utaar\.gradle\caches\9.0.0\transforms\2832c2c6cb6054ef436d80cc6e13b9dd\transformed\foundation-layout-release\res
+com.valentinesgarage.app-lifecycle-viewmodel-savedstate-2.8.3-19 C:\Users\utaar\.gradle\caches\9.0.0\transforms\28cbbb0950b085278d6b4041bfee493a\transformed\lifecycle-viewmodel-savedstate-2.8.3\res
+com.valentinesgarage.app-material-icons-core-release-20 C:\Users\utaar\.gradle\caches\9.0.0\transforms\2d2436e90b4d410c17a6585468885864\transformed\material-icons-core-release\res
+com.valentinesgarage.app-emoji2-views-helper-1.3.0-21 C:\Users\utaar\.gradle\caches\9.0.0\transforms\338cb7a20d8267ce9fe6c4a86cc0ddc0\transformed\emoji2-views-helper-1.3.0\res
+com.valentinesgarage.app-ui-tooling-data-release-22 C:\Users\utaar\.gradle\caches\9.0.0\transforms\385be2a7e89fc6479aa988c49d9bac00\transformed\ui-tooling-data-release\res
+com.valentinesgarage.app-lifecycle-viewmodel-release-23 C:\Users\utaar\.gradle\caches\9.0.0\transforms\399ae5d4c5a60c44d872cf0c1a85b11a\transformed\lifecycle-viewmodel-release\res
+com.valentinesgarage.app-material3-release-24 C:\Users\utaar\.gradle\caches\9.0.0\transforms\41a93f35cb1c246ed871591f649ce129\transformed\material3-release\res
+com.valentinesgarage.app-ui-unit-release-25 C:\Users\utaar\.gradle\caches\9.0.0\transforms\41fcb54282f35acae7f1b8a21b8497a1\transformed\ui-unit-release\res
+com.valentinesgarage.app-appcompat-1.6.1-26 C:\Users\utaar\.gradle\caches\9.0.0\transforms\46a1f07669ac831e89674798e5139dcd\transformed\appcompat-1.6.1\res
+com.valentinesgarage.app-lifecycle-viewmodel-compose-release-27 C:\Users\utaar\.gradle\caches\9.0.0\transforms\474af5da29c1b279dd35ab6b8d70546c\transformed\lifecycle-viewmodel-compose-release\res
+com.valentinesgarage.app-material-ripple-release-28 C:\Users\utaar\.gradle\caches\9.0.0\transforms\4a7726eb757f6373e5a410b207af509a\transformed\material-ripple-release\res
+com.valentinesgarage.app-lifecycle-process-2.8.3-29 C:\Users\utaar\.gradle\caches\9.0.0\transforms\52447ab23cbe6c922284022da57ca8b6\transformed\lifecycle-process-2.8.3\res
+com.valentinesgarage.app-material-release-30 C:\Users\utaar\.gradle\caches\9.0.0\transforms\5969062ee9fdf124ec5c49c88fe5d7bf\transformed\material-release\res
+com.valentinesgarage.app-navigation-runtime-2.7.7-31 C:\Users\utaar\.gradle\caches\9.0.0\transforms\5c31774762842917d06fa98f586d0910\transformed\navigation-runtime-2.7.7\res
+com.valentinesgarage.app-ui-tooling-preview-release-32 C:\Users\utaar\.gradle\caches\9.0.0\transforms\6a479cee12d55e3c39c16e26d295c445\transformed\ui-tooling-preview-release\res
+com.valentinesgarage.app-ui-graphics-release-33 C:\Users\utaar\.gradle\caches\9.0.0\transforms\6bc2ac23a08ee297943eeb6451b435ef\transformed\ui-graphics-release\res
+com.valentinesgarage.app-activity-compose-1.9.0-34 C:\Users\utaar\.gradle\caches\9.0.0\transforms\6f1583e93080079425f64e6225def8f6\transformed\activity-compose-1.9.0\res
+com.valentinesgarage.app-material-1.12.0-35 C:\Users\utaar\.gradle\caches\9.0.0\transforms\6fa73462a1bacda4fe50853dc72c7d5d\transformed\material-1.12.0\res
+com.valentinesgarage.app-cardview-1.0.0-36 C:\Users\utaar\.gradle\caches\9.0.0\transforms\73e86eb9c4ad38d6d2635ba17193c38a\transformed\cardview-1.0.0\res
+com.valentinesgarage.app-foundation-release-37 C:\Users\utaar\.gradle\caches\9.0.0\transforms\76c0beb63eb09ecf4b1f75fd40bfa09c\transformed\foundation-release\res
+com.valentinesgarage.app-customview-poolingcontainer-1.0.0-38 C:\Users\utaar\.gradle\caches\9.0.0\transforms\77044398dcb707c7edada07164c81359\transformed\customview-poolingcontainer-1.0.0\res
+com.valentinesgarage.app-activity-1.9.0-39 C:\Users\utaar\.gradle\caches\9.0.0\transforms\7e8f6fe6f1253d16afafc2a531fdb6a3\transformed\activity-1.9.0\res
+com.valentinesgarage.app-startup-runtime-1.1.1-40 C:\Users\utaar\.gradle\caches\9.0.0\transforms\96ec5428e9c10b3ee00198ba93bd2796\transformed\startup-runtime-1.1.1\res
+com.valentinesgarage.app-ui-util-release-41 C:\Users\utaar\.gradle\caches\9.0.0\transforms\9738d51552aa28a658a5e5229ed942ff\transformed\ui-util-release\res
+com.valentinesgarage.app-ui-release-42 C:\Users\utaar\.gradle\caches\9.0.0\transforms\987b8b444e3c4803b671965181609596\transformed\ui-release\res
+com.valentinesgarage.app-navigation-common-ktx-2.7.7-43 C:\Users\utaar\.gradle\caches\9.0.0\transforms\9f9afbca92bb46e3cdcd5c146adcc056\transformed\navigation-common-ktx-2.7.7\res
+com.valentinesgarage.app-navigation-common-2.7.7-44 C:\Users\utaar\.gradle\caches\9.0.0\transforms\a07e3e7e8a737b2edc5016c2d29decc4\transformed\navigation-common-2.7.7\res
+com.valentinesgarage.app-savedstate-1.2.1-45 C:\Users\utaar\.gradle\caches\9.0.0\transforms\a248884571ac5a166a19701155465193\transformed\savedstate-1.2.1\res
+com.valentinesgarage.app-ui-tooling-release-46 C:\Users\utaar\.gradle\caches\9.0.0\transforms\a4cb5946603aedd2b712e9ffa4767c80\transformed\ui-tooling-release\res
+com.valentinesgarage.app-lifecycle-livedata-core-2.8.3-47 C:\Users\utaar\.gradle\caches\9.0.0\transforms\a5a2db9fef51899556acdba3a372ef95\transformed\lifecycle-livedata-core-2.8.3\res
+com.valentinesgarage.app-lifecycle-livedata-core-ktx-2.8.3-48 C:\Users\utaar\.gradle\caches\9.0.0\transforms\af84468a1f9c69d2fcba9dda4508994e\transformed\lifecycle-livedata-core-ktx-2.8.3\res
+com.valentinesgarage.app-fragment-1.3.6-49 C:\Users\utaar\.gradle\caches\9.0.0\transforms\b1a41b7fe956cb238d162dd8cc4e86b4\transformed\fragment-1.3.6\res
+com.valentinesgarage.app-runtime-release-50 C:\Users\utaar\.gradle\caches\9.0.0\transforms\b3eebf4a9e28f36dab28cd5a0d05ba32\transformed\runtime-release\res
+com.valentinesgarage.app-navigation-compose-2.7.7-51 C:\Users\utaar\.gradle\caches\9.0.0\transforms\b64e3a0b7b2ac9f12c374a3cb5f9516c\transformed\navigation-compose-2.7.7\res
+com.valentinesgarage.app-runtime-saveable-release-52 C:\Users\utaar\.gradle\caches\9.0.0\transforms\b7e7f54eb53965c3433bb1f48c4b63bf\transformed\runtime-saveable-release\res
+com.valentinesgarage.app-annotation-experimental-1.4.0-53 C:\Users\utaar\.gradle\caches\9.0.0\transforms\beaafac4aae0c59cca4a958b94ab72d0\transformed\annotation-experimental-1.4.0\res
+com.valentinesgarage.app-material-icons-extended-release-54 C:\Users\utaar\.gradle\caches\9.0.0\transforms\c063fe631ac79c4a539946ac9ce84eed\transformed\material-icons-extended-release\res
+com.valentinesgarage.app-lifecycle-livedata-2.8.3-55 C:\Users\utaar\.gradle\caches\9.0.0\transforms\c79e4cf20fcb1f8b7c3e4eef17c99a61\transformed\lifecycle-livedata-2.8.3\res
+com.valentinesgarage.app-ui-text-release-56 C:\Users\utaar\.gradle\caches\9.0.0\transforms\cd7a41e8275cf6178de97d081d08b1f8\transformed\ui-text-release\res
+com.valentinesgarage.app-animation-release-57 C:\Users\utaar\.gradle\caches\9.0.0\transforms\da788f1ab0243737e22ac788e00695c7\transformed\animation-release\res
+com.valentinesgarage.app-lifecycle-viewmodel-ktx-2.8.3-58 C:\Users\utaar\.gradle\caches\9.0.0\transforms\dac4e3f6181225dc1fe17fa44cf64ecf\transformed\lifecycle-viewmodel-ktx-2.8.3\res
+com.valentinesgarage.app-constraintlayout-2.0.1-59 C:\Users\utaar\.gradle\caches\9.0.0\transforms\dc674dc318db67cc616cc37d62c95421\transformed\constraintlayout-2.0.1\res
+com.valentinesgarage.app-savedstate-ktx-1.2.1-60 C:\Users\utaar\.gradle\caches\9.0.0\transforms\e035fa838d93665b9a7c2ed939613890\transformed\savedstate-ktx-1.2.1\res
+com.valentinesgarage.app-lifecycle-runtime-ktx-release-61 C:\Users\utaar\.gradle\caches\9.0.0\transforms\e4775f3f1de9bc5cf524772424033f5b\transformed\lifecycle-runtime-ktx-release\res
+com.valentinesgarage.app-viewpager2-1.0.0-62 C:\Users\utaar\.gradle\caches\9.0.0\transforms\e6117c37b91952b659bb053f0b4f64e4\transformed\viewpager2-1.0.0\res
+com.valentinesgarage.app-lifecycle-runtime-release-63 C:\Users\utaar\.gradle\caches\9.0.0\transforms\e9670982afef1ea2b6ef3f19efa2374c\transformed\lifecycle-runtime-release\res
+com.valentinesgarage.app-core-runtime-2.2.0-64 C:\Users\utaar\.gradle\caches\9.0.0\transforms\e9f5d6f554f8c76f5e1c3507e90a30d3\transformed\core-runtime-2.2.0\res
+com.valentinesgarage.app-animation-core-release-65 C:\Users\utaar\.gradle\caches\9.0.0\transforms\eedc43d20e872932721d604c00de894c\transformed\animation-core-release\res
+com.valentinesgarage.app-ui-test-manifest-1.6.8-66 C:\Users\utaar\.gradle\caches\9.0.0\transforms\fa469e9f47ee301fedcf961fdb887783\transformed\ui-test-manifest-1.6.8\res
+com.valentinesgarage.app-core-ktx-1.13.1-67 C:\Users\utaar\.gradle\caches\9.0.0\transforms\fc3939c7b3b8cacbbc759cadf5a03580\transformed\core-ktx-1.13.1\res

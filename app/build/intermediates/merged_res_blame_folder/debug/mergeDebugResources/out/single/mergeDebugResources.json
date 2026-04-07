@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "C:\\Users\\utaar\\.gradle\\daemon\\9.0.0\\com.valentinesgarage.app-debug-4:\\drawable_ic_truck_service.xml.flat",
+        "source": "C:\\Users\\utaar\\.gradle\\daemon\\9.0.0\\com.valentinesgarage.app-main-6:\\drawable\\ic_truck_service.xml"
+    },
+    {
+        "merged": "com.valentinesgarage.app-debug-4:/drawable_illustration_service_bay.xml.flat",
+        "source": "com.valentinesgarage.app-main-6:/drawable/illustration_service_bay.xml"
+    }
+]
